@@ -58,6 +58,7 @@ The system manages industrial plastic injection products including:
 
 Each product contains:
 
+- Product ID
 - Product name
 - Size in millimeters
 - Type (Con Tope / Sin Tope)
@@ -96,33 +97,22 @@ Delete products from the database.
 
 ---
 
-## Future Improvements
-
-- Product search filters
-- Authentication system
-- Graphical user interface
-- REST API with Spring Boot
-- Production reports
-- Export inventory reports
-
----
 
 ## Screenshots
 
 ### Main Menu
 
-(Add screenshot here)
+![Main Menu](screenshots/menu.jpeg)
 
 ### Product List
 
-(Add screenshot here)
-
+![Main Menu](screenshots/ProductList.jpeg)
 ### CRUD Operations
 
-(Add screenshot here)
-
+![Main Menu](screenshots/UpdateTest.jpeg)
+![Main Menu](screenshots/UpdateResult.jpeg)
 ---
 
 ## Author
 
-Developed by YOUR NAME
+Developed by Tomas Figini
