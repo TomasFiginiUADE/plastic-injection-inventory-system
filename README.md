@@ -112,7 +112,22 @@ Delete products from the database.
 ![Main Menu](screenshots/UpdateTest.jpeg)
 ![Main Menu](screenshots/UpdateResult.jpeg)
 ---
+## Database Setup
 
+1. Install MySQL Server
+2. Open MySQL Workbench
+3. Run the SQL script located in:
+
+```text
+sql/setup.sql
+```
+
+This will automatically create:
+- the database
+- the products table
+- sample inventory data
+
+---
 ## Author
 
 Developed by Tomas Figini
